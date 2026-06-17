@@ -1,0 +1,5 @@
+2024-01-15 10:00:01 INFO user=riya.shah src=10.0.1.45 action=LOGIN status=SUCCESS attempts=1
+2024-01-15 10:05:22 INFO user=priya.mehta src=10.0.1.88 action=LOGIN status=SUCCESS attempts=1
+2024-01-15 10:11:09 INFO user=amit.joshi src=10.0.1.102 action=TRANSFER status=SUCCESS attempts=1
+2024-01-15 10:14:33 INFO user=dev.ops src=192.168.5.10 action=CONFIG status=SUCCESS attempts=1
+2024-01-15 10:22:47 INFO user=riya.shah src=10.0.1.45 action=LOGOUT status=SUCCESS attempts=1
